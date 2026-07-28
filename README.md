@@ -9,7 +9,7 @@ A minimal two-page personal website built with Django, demonstrating the MVT (Mo
 ## How to Run
 
 1. Clone the repository:
-git clone <your-repo-url>
+git clone https://github.com/Autrine/portfolio_site.git 
 cd portfolio_site
 
 2. Create and activate a virtual environment:
